@@ -216,31 +216,40 @@ Default rejection behavior: Unless explicitly specified otherwise, trust boundar
 
 ## Section 4 — Deployment, Data Access and Recovery
 
-1. Operators MUST be able to demonstrate deployment, health verification,
-   and rollback for a covered service.
-2. Deployments MUST verify the identity and integrity of the approved
-   immutable artifact they run.
-3. Infrastructure and operational tooling MUST protect stored secrets and
-   prevent their disclosure in logs, diagnostics, deployment and rollback.
-4. Database clients MUST authenticate the database peer and reject
-   connections to untrusted peers.
-5. Routine runtime privileges MUST be separated from privileges used for
-   database migrations.
-6. Operators MUST be able to verify migration provenance and its
-   relationship to the deployed artifact.
-7. Database client connections MUST be bounded and the configured bound
-   MUST be verifiable.
-8. Database providers and portability choices remain with the applicable
-   governance or product authority. This contract governs the observable
-   database access and recovery requirements in this section.
-9. Backups MUST be encrypted and recoverable independently of the primary
-   database provider. Operators MUST test that backups can be restored.
+**4.1** Operators MUST be able to demonstrate deployment, health verification,
+and rollback for a covered service.
+
+**4.2** Deployments MUST verify the identity and integrity of the approved
+immutable artifact they run.
+
+**4.3** Infrastructure and operational tooling MUST protect stored secrets and
+prevent their disclosure in logs, diagnostics, deployment and rollback.
+
+**4.4** Database clients MUST authenticate the database peer and reject
+connections to untrusted peers.
+
+**4.5** Routine runtime privileges MUST be separated from privileges used for
+database migrations.
+
+**4.6** Operators MUST be able to verify migration provenance and its
+relationship to the deployed artifact.
+
+**4.7** Database client connections MUST be bounded and the configured bound
+MUST be verifiable.
+
+**4.8** Database providers and portability choices remain with the applicable
+governance or product authority. This contract governs the observable
+database access and recovery requirements in this section.
+
+**4.9** Backups MUST be encrypted and recoverable independently of the primary
+database provider. Operators MUST test that backups can be restored.
 
 ## Amendment notice — v0.3
 
 The Phase 1 technical ruling adds Section 4 and extends Section 1.2 to
-cover database access and recovery behavior. The 3iAtlas Node Standard
-§6 is the source of the reviewed requirements. Release tooling,
+cover database access and recovery behavior. The [3iAtlas Node Standard §6](https://github.com/Starisian-Technologies/sparxstar-architecture-governance-registry/blob/fe8ce66821ed18c83366da5dcdf5277601ee6fea/contracts/3iatlas-node-standard.md#6-infrastructure-invariants-this-standard-needs-that-sics-does-not-yet-contain)
+records the proposal provenance. Interpret the resulting requirements
+under the SICS authority and amendment rules in Section 2. Release tooling,
 configuration mechanisms, role names, packaging, connection limits and
 provider selection remain implementation decisions. Foundational consent,
 sovereignty and provenance requirements retain their existing authority.
