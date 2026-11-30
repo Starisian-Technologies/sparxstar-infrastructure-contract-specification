@@ -1,8 +1,8 @@
 # Starisian Infrastructure Contract Specification
 
-SICS v0.2 — PARTIAL DRAFT
+SICS v0.3 — PARTIAL DRAFT
 
-Sections 1–3 of 10
+Sections 1–4 of 10
 
 Starisian Technologies © 2026. All Rights Reserved.
 
@@ -26,12 +26,13 @@ This contract governs:
 - Any infrastructure stack on which the SPARXSTAR DVE platform is deployed
 - Any third-party implementation or certifying authority claiming contract compatibility
 - All Starisian Technologies reference implementations
+- Deployment, artifact integrity, database access, backup and recovery behavior for covered implementations
 
 This contract does not govern:
 
 - Internal application logic of DVE plugins or WordPress components
 - The specific edge provider used, provided its trust boundary behavior satisfies the requirements defined herein
-- Storage providers, CDN configuration, or DNS topology
+- Selection of storage providers, CDN configuration, or DNS topology
 
 ### 1.3 Relationship to Implementing Repositories
 
@@ -95,7 +96,7 @@ This document uses RFC 2119 normative language throughout:
 
 ### 2.3 Versioning
 
-This document is versioned. The current version is SICS v0.2.
+This document is versioned. The current version is SICS v0.3.
 
 All changes require a version increment, a published amendment notice, and a backward compatibility statement. Silent amendment is prohibited.
 
@@ -213,7 +214,51 @@ Default rejection behavior: Unless explicitly specified otherwise, trust boundar
 
 ---
 
-*End of SICS v0.2 partial draft. Sections 4 through 10 pending.*
+## Section 4 — Deployment, Data Access and Recovery
+
+**4.1** Operators MUST be able to demonstrate deployment, health verification,
+and rollback for a covered service.
+
+**4.2** Deployments MUST verify the identity and integrity of the approved
+immutable artifact they run.
+
+**4.3** Infrastructure and operational tooling MUST protect stored secrets and
+prevent their disclosure in logs, diagnostics, deployment and rollback.
+
+**4.4** Database clients MUST authenticate the database peer and reject
+connections to untrusted peers.
+
+**4.5** Routine runtime privileges MUST be separated from privileges used for
+database migrations.
+
+**4.6** Operators MUST be able to verify migration provenance and its
+relationship to the deployed artifact.
+
+**4.7** Database client connections MUST be bounded and the configured bound
+MUST be verifiable.
+
+**4.8** Database providers and portability choices remain with the applicable
+governance or product authority. This contract governs the observable
+database access and recovery requirements in this section.
+
+**4.9** Backups MUST be encrypted and recoverable independently of the primary
+database provider. Operators MUST test that backups can be restored.
+
+## Amendment notice — v0.3
+
+The Phase 1 technical ruling adds Section 4 and extends Section 1.2 to
+cover database access and recovery behavior. The [3iAtlas Node Standard §6](https://github.com/Starisian-Technologies/sparxstar-architecture-governance-registry/blob/fe8ce66821ed18c83366da5dcdf5277601ee6fea/contracts/3iatlas-node-standard.md#6-infrastructure-invariants-this-standard-needs-that-sics-does-not-yet-contain)
+records the proposal provenance. Interpret the resulting requirements
+under the SICS authority and amendment rules in Section 2. Release tooling,
+configuration mechanisms, role names, packaging, connection limits and
+provider selection remain implementation decisions. Foundational consent,
+sovereignty and provenance requirements retain their existing authority.
+
+Compatibility: Sections 1–3 retain their existing requirements. Prior
+v0.2 verification remains evidence for those requirements. A v0.3 claim
+requires separate evidence for the additional Section 4 obligations.
+
+*End of SICS v0.3 partial draft. Sections 5 through 10 pending.*
 
 ---
 

@@ -2,7 +2,7 @@
 
 # Starisian Infrastructure Contract Specification (SICS)
 
-**SICS v0.2 — Partial Draft (Sections 1–3 of 10)**
+**SICS v0.3 — Partial Draft (Sections 1–4 of 10)**
 
 Starisian Technologies © 2026. All Rights Reserved.
 
@@ -23,7 +23,7 @@ SICS does not prescribe technology choices. It prescribes observable behaviors, 
 
 | File | Description |
 |------|-------------|
-| [`starisian-infrastructure-contract-specification.md`](./starisian-infrastructure-contract-specification.md) | SICS v0.2 partial draft — Sections 1–3 |
+| [`starisian-infrastructure-contract-specification.md`](./starisian-infrastructure-contract-specification.md) | SICS v0.3 partial draft — Sections 1–4 |
 | [`LICENSE`](./LICENSE) | Starisian Technologies Proprietary License |
 
 ---
@@ -32,10 +32,11 @@ SICS does not prescribe technology choices. It prescribes observable behaviors, 
 
 | Section | Title | Status |
 |---------|-------|--------|
-| 1 | Purpose and Scope | ✅ Published (v0.2) |
-| 2 | Normative Authority | ✅ Published (v0.2) |
-| 3 | Universal Mandatory Invariants | ✅ Published (v0.2) |
-| 4–10 | Remaining sections | 🔜 Pending |
+| 1 | Purpose and Scope | ✅ Published (v0.3) |
+| 2 | Normative Authority | ✅ Published (v0.3) |
+| 3 | Universal Mandatory Invariants | ✅ Published (v0.3) |
+| 4 | Deployment, Data Access and Recovery | ✅ Published (v0.3) |
+| 5–10 | Remaining sections | 🔜 Pending |
 
 ---
 
