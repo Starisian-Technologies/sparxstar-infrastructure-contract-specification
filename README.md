@@ -23,9 +23,9 @@ SICS does not prescribe technology choices. It prescribes observable behaviors, 
 
 ## Repository Contents
 
-| [`03-runtime-infrastructure-sics-amendment.md`](./03-runtime-infrastructure-sics-amendment.md) | SICS v0.4 runtime infrastructure amendment — approved |
 | File | Description |
 |------|-------------|
+| [`03-runtime-infrastructure-sics-amendment.md`](./03-runtime-infrastructure-sics-amendment.md) | SICS v0.4 runtime infrastructure amendment — approved |
 | [`starisian-infrastructure-contract-specification.md`](./starisian-infrastructure-contract-specification.md) | SICS v0.3 partial draft — Sections 1–4 |
 | [`LICENSE`](./LICENSE) | Starisian Technologies Proprietary License |
 
