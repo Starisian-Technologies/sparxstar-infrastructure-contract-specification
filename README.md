@@ -2,7 +2,9 @@
 
 # Starisian Infrastructure Contract Specification (SICS)
 
-**SICS v0.3 — Partial Draft (Sections 1–4 of 10)**
+**SICS v0.4 amendment — approved**
+
+Max Barrett approved the [11 December 2026 runtime infrastructure amendment](./03-runtime-infrastructure-sics-amendment.md). The source retains its original proposal wording. SICS v0.3 remains the unchanged baseline.
 
 Starisian Technologies © 2026. All Rights Reserved.
 
@@ -23,12 +25,13 @@ SICS does not prescribe technology choices. It prescribes observable behaviors, 
 
 | File | Description |
 |------|-------------|
+| [`03-runtime-infrastructure-sics-amendment.md`](./03-runtime-infrastructure-sics-amendment.md) | SICS v0.4 runtime infrastructure amendment — approved |
 | [`starisian-infrastructure-contract-specification.md`](./starisian-infrastructure-contract-specification.md) | SICS v0.3 partial draft — Sections 1–4 |
 | [`LICENSE`](./LICENSE) | Starisian Technologies Proprietary License |
 
 ---
 
-## Document Structure
+## SICS v0.3 baseline structure
 
 | Section | Title | Status |
 |---------|-------|--------|
